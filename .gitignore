@@ -1,1 +1,43 @@
 /venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Jupyter and notebook checkpoints
+.ipynb_checkpoints/
+
+# TensorFlow and model files
+*.h5
+*.ckpt
+*.pb
+*.tflite
+
+# Logs and outputs
+*.log
+*.json
+*.csv
+training_log.json
+
+# Feature and extracted data
+extracted_frames/
+movinet_features/
+tfhub_cache/
+
+# Dataset (if not public)
+DCSASS Dataset/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Other
+*.tmp
+*.bak
+
+# Ignore test videos and large files
+*.mp4
+*.avi
+*.mov
