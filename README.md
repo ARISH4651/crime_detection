@@ -54,8 +54,13 @@ The solution follows a modular architecture:
 # Folder Structure:
 
 ├── extract_frames.py            # Utility to extract frames from videos
+
 ├── extract_movinet_features.py  # Main script to generate feature vectors
+
 ├── train_movinet_clean.py       # Trains the anomaly detection classifier
+
 ├── test_movinet.py              # Runs inference on features
+
 ├── requirements.txt             # Python dependencies
+
 └── .gitignore
